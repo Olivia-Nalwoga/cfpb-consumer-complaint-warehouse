@@ -35,7 +35,11 @@ The report includes:
 - Credit reporting trends in 2026.
 - Response timeliness and CFPB forwarding efficiency.
 
-**Power BI report:** [Add final product link here]
+**Power BI report:** [Download the interactive Power BI dashboard (.pbix)](powerbi/CFPB_Complaint_Intelligence.pbix)
+
+### Dashboard Preview
+
+![Power BI Executive Overview](powerbi/executive-overview.png)
 
 ## Key Findings
 
