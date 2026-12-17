@@ -219,6 +219,14 @@ Rates and averages are calculated using their underlying numerators and denomina
 
 An independent reconciliation of October 2026 complaint counts returned 754,226 complaints in both Curated and Serving, with a difference of zero.
 
+### P4 Validation Evidence
+
+- [Company forwarding validation](evidence/p4-company-forwarding-validation.png)
+- [Product and company Serving reconciliation](evidence/p4-serving-reconciliation%20%281%29.png)
+
+Both Serving tables reconcile to 18,917,763 complaints,
+113,609 late responses and 18,917,763 eligible responses.
+
 ## Data Lineage — Check One Number
 
 I selected October 2026 student loan complaints to verify the late-response rate.
@@ -280,7 +288,7 @@ The warehouse uses a fixed source extract with reporting coverage through Octobe
 4. Build the reporting mapping using `05_product_mapping.sql`.
 5. Build monthly product Serving using `06_serving.sql`.
 6. Run Serving reconciliation checks using `07_serving_checks.sql`.
-7. Rebuild the monthly company forwarding Serving table.
+7. Rebuild the monthly company forwarding Serving table using [12_monthly_company_forwarding.sql](sql/12_monthly_company_forwarding.sql).
 8. Refresh the Power BI report.
 
 ### Power BI Refresh
@@ -295,7 +303,7 @@ For a newer source extract, review the product mapping and update the reporting 
 
 The report is not a live, automatically refreshed product.
 
-**Last successful Power BI refresh:** [Add actual date and time]
+**Last successful Power BI refresh:** December 17, 2026.
 
 ## Limitations
 
